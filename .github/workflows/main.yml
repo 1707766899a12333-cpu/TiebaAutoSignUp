@@ -3,7 +3,7 @@ name: Tieba Auto Sign Up
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 17 * * *'
+    - cron: '47 17 * * *'
   # push:
   #   branches:
   #     - main
